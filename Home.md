@@ -8,8 +8,6 @@ Welcome to the MerakiNetOps Wiki! Here you will find comprehensive documentation
 
 [File Structure](#file-structure)
 
-[Contributing]()
-
 ## 1. Introduction <a name="introduction"></a>
 
 MerakiNetOps is a Python-based tool designed to streamline the configuration and management of Meraki network operations. With MerakiNetOps, you can automate tasks such as configuring RADIUS servers, setting up syslog servers, and claiming devices onto your Meraki network.
