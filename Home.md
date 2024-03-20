@@ -3,8 +3,11 @@ Welcome to the MerakiNetOps Wiki! Here you will find comprehensive documentation
 
 ## Table of Contents
 [Introduction](#introduction)
+
 [Quickstart](#quickstart)
+
 [File Structure](#file-structure)
+
 [Contributing]()
 
 ## 1. Introduction <a name="introduction"></a>
