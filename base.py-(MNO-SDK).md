@@ -5,7 +5,7 @@ The base.py module offers essential utility functions used as a foundation for b
 
 
 
-## Functions:
+## Functions
 
 1. **choose_file():**
    - Opens a file dialog window using the tkinter library, allowing the user to select a file from their local filesystem.
